@@ -46,3 +46,10 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+## Addendum — 29 novembre 2026
+Les tests navigateur demandés par l'addendum précédent ont été refaits sur la
+version régénérée (Chromium, 320/375/1280 px, 9 pages) : 0 erreur JS, 0 requête
+externe, clavier, formulaire désactivé et mode sans JS réussis. Détails dans
+PREPARATION_REPORT.md. Restent NON VÉRIFIÉS : lecteur d'écran, Firefox/Safari,
+validateur W3C, revue juridique. Aucun autre point incomplet ; site non reconstruit.
