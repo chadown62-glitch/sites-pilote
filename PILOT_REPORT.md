@@ -46,3 +46,10 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+## Mise à jour — 30 novembre 2026
+Les tests navigateur sur la version régénérée (signalés « à refaire ») ont été
+exécutés : voir PREPARATION_REPORT.md. Résultat : 18 combinaisons page/viewport
+sans erreur JS, requête externe ni débordement ; navigation clavier et formulaire
+désactivé confirmés. Restent non vérifiés : lecteur d'écran, autres navigateurs,
+validation W3C, revue juridique. Aucune autre reconstruction n'était justifiée.

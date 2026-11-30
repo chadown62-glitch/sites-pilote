@@ -90,3 +90,15 @@ Test navigateur à nouveau tenté : **NON VÉRIFIÉ**, code 2, Chromium absent.
 Aucun téléchargement, achat, paiement, publication ou contact externe de test.
 La suite réussie ne valide ni la conformité juridique ni la sécurité exhaustive.
 Les observations de comptes et la configuration réelle demeurent hors dépôt public.
+
+
+## Test navigateur réexécuté — 30 novembre 2026
+Le seul point resté NON VÉRIFIÉ (test navigateur, Chromium absent) a été repris
+sur la version actuelle, avec le Chromium/Playwright préinstallé (aucun téléchargement).
+Constaté, 9 pages × viewports 375 px et 1280 px (file://) : 0 erreur JS/console,
+0 requête externe, 0 débordement horizontal, 1 seul h1, bannière « Démonstration —
+entreprise fictive » présente. Clavier : premier Tab = lien d'évitement ; menu
+mobile ouvert à Entrée (aria-expanded=true), fermé par Échap (false). Contact :
+3 champs et bouton d'envoi désactivés. `check.py` OK ; 40 tests unittest OK.
+Toujours NON VÉRIFIÉ : lecteur d'écran, Firefox/Safari, appareils physiques,
+validateur W3C, revue juridique. Aucun code du site modifié.
