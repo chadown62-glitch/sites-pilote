@@ -46,3 +46,10 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+
+## Reprise du 2026-12-01 — point incomplet traité
+Seul point incomplet : tests navigateur de la version régénérée (Chromium absent à la relecture précédente). Le site n'a pas été reconstruit.
+- `python3 tools/check.py` : OK. `python3 -m unittest discover -s tests` : 40 tests OK.
+- `node tools/browser-check.cjs` (Chromium/Playwright préinstallés, serveur local 127.0.0.1) : **RÉUSSI**, code 0 — 9 pages à 320, 375 et 1280 px ; 0 requête externe ; 0 erreur JavaScript ; clavier, formulaire désactivé et mode sans JavaScript : passed.
+- Toujours NON VÉRIFIÉ : lecteur d'écran, Firefox/Safari, appareils réels, validateur HTML W3C, HTTPS/hébergeur, revue juridique. Les conditions avant publication réelle ci-dessus restent inchangées.
