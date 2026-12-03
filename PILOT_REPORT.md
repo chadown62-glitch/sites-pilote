@@ -46,3 +46,12 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+
+## Addendum — contrôle navigateur sur la version régénérée (2026-12-03)
+Seul point incomplet : refaire les tests navigateur. Chromium étant disponible,
+`tools/browser-check.cjs` a été exécuté (code 0) sur les 9 pages à 320, 375 et
+1280 px : 0 erreur JavaScript, 0 requête externe, clavier OK, formulaire
+désactivé OK, rendu sans JavaScript OK. `tools/check.py` OK ; 40 tests Python OK.
+Limites inchangées : Chromium seul, pas de lecteur d'écran, pas de Firefox/Safari,
+pas de validation W3C, pas de revue juridique. Aucune conformité n'est affirmée.
