@@ -46,3 +46,13 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+
+## Reprise — 4 décembre 2026 (point incomplet : tests navigateur)
+Seul point ouvert de l'addendum : refaire les tests navigateur sur la version actuelle. Site non reconstruit.
+Constaté : `python3 tools/check.py` OK ; 40 tests Python OK ; `tools/browser-check.cjs`
+(Chromium headless, 9 pages, largeurs 320/375/1280 px) : 0 erreur JS, 0 requête externe,
+clavier, formulaire désactivé et mode sans JavaScript réussis.
+Limites inchangées : Chromium seul, pas de lecteur d'écran, pas de validateur W3C, pas de
+revue juridique ; aucune conformité ni sécurité absolue n'est affirmée. Conditions de
+publication réelle inchangées.
