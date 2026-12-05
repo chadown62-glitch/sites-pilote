@@ -46,3 +46,10 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+## Mise à jour — 5 décembre 2026
+Les tests navigateur ont été réexécutés sur la version régénérée (Chromium, 320/375/1280 px,
+9 pages) : 0 erreur JS, 0 requête externe, clavier, formulaire désactivé et mode sans JS
+réussis. `tools/check.py` OK et 40 tests unitaires OK. Limites inchangées : autres
+navigateurs, lecteur d'écran, validation W3C, revue juridique non effectués.
+Aucun point incomplet restant pour le pilote ; pas de nouvelle reconstruction.

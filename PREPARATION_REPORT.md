@@ -90,3 +90,12 @@ Test navigateur à nouveau tenté : **NON VÉRIFIÉ**, code 2, Chromium absent.
 Aucun téléchargement, achat, paiement, publication ou contact externe de test.
 La suite réussie ne valide ni la conformité juridique ni la sécurité exhaustive.
 Les observations de comptes et la configuration réelle demeurent hors dépôt public.
+
+
+## Test navigateur — 5 décembre 2026
+Exécution de `tools/browser-check.cjs` (Chromium + Playwright préinstallés, serveur
+local, aucun téléchargement) sur la version régénérée : code 0. 9 pages à 320, 375 et
+1280 px ; 0 requête externe, 0 erreur JavaScript ; clavier, formulaire désactivé et
+mode sans JavaScript : réussis. Le résultat « NON VÉRIFIÉ » précédent est donc levé
+pour Chromium seulement. Restent non vérifiés : Firefox/Safari, lecteur d'écran,
+appareils physiques, validateur W3C, revue juridique, hébergement réel.
