@@ -46,3 +46,8 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+## Mise à jour — 2026-12-06
+Seul point incomplet : test navigateur sur la version régénérée. Réexécuté : réussi
+(voir PREPARATION_REPORT.md). Aucune reconstruction du site. Limites et conditions
+de publication ci-dessus inchangées.

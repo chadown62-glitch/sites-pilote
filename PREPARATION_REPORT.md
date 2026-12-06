@@ -90,3 +90,11 @@ Test navigateur à nouveau tenté : **NON VÉRIFIÉ**, code 2, Chromium absent.
 Aucun téléchargement, achat, paiement, publication ou contact externe de test.
 La suite réussie ne valide ni la conformité juridique ni la sécurité exhaustive.
 Les observations de comptes et la configuration réelle demeurent hors dépôt public.
+
+
+## Test navigateur réexécuté — 2026-12-06
+`node tools/browser-check.cjs` (Chromium préinstallé, sans téléchargement) : **réussi**, code 0.
+9 pages à 320, 375 et 1280 px : 0 requête externe, 0 erreur JavaScript, navigation clavier,
+formulaire désactivé et affichage sans JavaScript constatés. `check.py` OK, 40 tests Python OK.
+Limites inchangées : Chromium seul, pas de lecteur d'écran, pas de HTTPS/hébergeur réel,
+pas de revue juridique. Ce résultat remplace le « NON VÉRIFIÉ » navigateur précédent.
