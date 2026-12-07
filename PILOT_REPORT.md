@@ -46,3 +46,11 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+
+## Mise à jour — 7 décembre 2026
+Seul point incomplet : le test navigateur de la version régénérée (NON VÉRIFIÉ jusque-là, Chromium absent).
+Il a été exécuté : 9 pages, 320/375/1280 px, 0 erreur JS, 0 requête externe, clavier, formulaire désactivé et
+mode sans JS réussis. Contrôles statiques et 40 tests Python toujours OK. Les limites listées plus haut
+(autres navigateurs, lecteur d'écran, validateur HTML, revue juridique) restent NON VÉRIFIÉES.
+Aucune reconstruction du site n'a été faite.
