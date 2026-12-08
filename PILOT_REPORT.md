@@ -46,3 +46,12 @@ réexécutés dans l'environnement de relecture faute de Chromium installé.
 Les pages ont aussi été régénérées pour retirer les styles inline et préciser que
 l'hébergeur éventuel peut traiter des journaux techniques. Refaire les tests
 navigateur sur cette version avant toute utilisation réelle.
+
+
+## Reprise — 8 décembre 2026 (seul point incomplet : tests navigateur)
+Site non reconstruit. `tools/check.py` OK ; 40 tests Python réussis (constatés).
+Chromium disponible : tests réalisés sur la version régénérée actuelle (script ad hoc, non versionné) :
+- 9 pages × 375 px et 1280 px : 0 erreur JS/console, 0 requête externe, 0 débordement horizontal, bannière « Démonstration — entreprise fictive » présente (constaté).
+- Premier focus clavier = lien d'évitement sur chaque page ; menu mobile ouvert à Entrée, fermé par Échap, `aria-expanded` mis à jour (constaté).
+- Contact : 0 champ actif (`fieldset disabled` + bouton désactivé) (constaté).
+Toujours NON VÉRIFIÉ : lecteur d'écran, Firefox/Safari, appareils réels, validateur W3C, revue juridique. Aucune conformité ni sécurité absolue n'est affirmée.
